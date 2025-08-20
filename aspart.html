@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AspartMotor - Marketplace Spare Part Motor Terpercaya</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+body {
+font-family: 'Inter', sans-serif;
+}
+
+.gradient-bg {
+background: linear-gradient(135deg, #1e40af 0%, #3b82f6 50%, #60a5fa 100%);
+}
+
+.notification {
+animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+from {
+transform: translateX(100%);
+opacity: 0;
+}
+to {
+transform: translateX(0);
+opacity: 1;
+}
+}
+
+.fade-out {
+animation: fadeOut 0.5s ease-out forwards;
+}
+
+@keyframes fadeOut {
+to {
+transform: translateX(100%);
+opacity: 0;
+}
+}
+
+.hover-scale {
+transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+transform: scale(1.05);
+}
+
+.pulse-blue {
+animation: pulseBlue 2s infinite;
+}
+
+@keyframes pulseBlue {
+0%, 100% {
+box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7);
+}
+50% {
+box-shadow: 0 0 0 10px rgba(59, 130, 246, 0);
+}
+}
+</style>
+</head>
+<body class="bg-gray-50">
+<!-- Notification Container -->
+<div id="notificationContainer" class="fixed top-4 right-4 z-50 space-y-2"></div>
+
+<!-- Header -->
+<header class="bg-white shadow-lg sticky top-0 z-40">
+<div class="container mx-auto px-4 py-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-3">
+<div class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center">
+<i class="fas fa-motorcycle text-white text-xl"></i>
+</div>
+<div>
+<h1 class="text-2xl font-bold text-blue-900">AspartMotor</h1>
+<p class="text-sm text-gray-600">Spare Part Motor Terpercaya</p>
+</div>
+</div>
+
+<nav class="hidden md:flex items-center space-x-8">
+<a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition-colors">Beranda</a>
+<a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition-colors">Kategori</a>
+<a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition-colors">Promo</a>
+<a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition-colors">Bantuan</a>
+</nav>
+
+<div class="flex items-center space-x-4">
+<div class="relative">
+<input type="text" placeholder="Cari spare part..." class="w-64 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+<i class="fas fa-search absolute right-3 top-3 text-gray-400"></i>
+</div>
+<button class="relative p-2 text-gray-600 hover:text-blue-600 transition-colors">
+<i class="fas fa-shopping-cart text-xl"></i>
+<span class="absolute -top-1 -right-1 bg-red-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+</button>
+<button class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg font-medium transition-colors">
+Masuk
+</button>
+</div>
+</div>
+</div>
+</header>
+
+<!-- Hero Section -->
+<section class="gradient-bg text-white py-20">
+<div class="container mx-auto px-4 text-center">
+<h2 class="text-5xl font-bold mb-6">Spare Part Motor Berkualitas<br>Harga Terjangkau</h2>
+<p class="text-xl mb-8 opacity-90">Dapatkan spare part original dan KW super untuk semua jenis motor.<br>Garansi resmi, pengiriman cepat ke seluruh Indonesia!</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+<button class="bg-white text-blue-600 px-8 py-4 rounded-lg font-bold text-lg hover:bg-gray-100 transition-colors pulse-blue">
+<i class="fas fa-shopping-bag mr-2"></i>
+Belanja Sekarang
+</button>
+<button class="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-blue-600 transition-colors">
+<i class="fas fa-phone mr-2"></i>
+Konsultasi Gratis
+</button>
+</div>
+<div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+<div class="bg-white/10 backdrop-blur-sm rounded-lg p-6">
+<i class="fas fa-shield-alt text-3xl mb-4"></i>
+<h3 class="font-bold text-lg mb-2">Garansi Resmi</h3>
+<p class="opacity-90">Semua produk bergaransi resmi</p>
+</div>
+<div class="bg-white/10 backdrop-blur-sm rounded-lg p-6">
+<i class="fas fa-shipping-fast text-3xl mb-4"></i>
+<h3 class="font-bold text-lg mb-2">Pengiriman Cepat</h3>
+<p class="opacity-90">Same day delivery area Jabodetabek</p>
+</div>
+<div class="bg-white/10 backdrop-blur-sm rounded-lg p-6">
+<i class="fas fa-headset text-3xl mb-4"></i>
+<h3 class="font-bold text-lg mb-2">Support 24/7</h3>
+<p class="opacity-90">Tim ahli siap membantu Anda</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Promo Banner -->
+<section class="bg-red-500 text-white py-4">
+<div class="container mx-auto px-4">
+<div class="flex items-center justify-center space-x-4 animate-pulse">
+<i class="fas fa-fire text-2xl"></i>
+<span class="font-bold text-lg">FLASH SALE! Diskon hingga 70% untuk semua kategori - Berakhir dalam 2 jam!</span>
+<i class="fas fa-fire text-2xl"></i>
+</div>
+</div>
+</section>
+
+<!-- Categories -->
+<section class="py-16">
+<div class="container mx-auto px-4">
+<h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Kategori Populer</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6">
+<div class="bg-white rounded-lg shadow-md p-6 text-center hover-scale cursor-pointer">
+<i class="fas fa-oil-can text-4xl text-blue-600 mb-4"></i>
+<h3 class="font-semibold text-gray-800">Oli Mesin</h3>
+<p class="text-sm text-gray-600 mt-2">1,234 produk</p>
+</div>
+<div class="bg-white rounded-lg shadow-md p-6 text-center hover-scale cursor-pointer">
+<i class="fas fa-cog text-4xl text-blue-600 mb-4"></i>
+<h3 class="font-semibold text-gray-800">Filter Udara</h3>
+<p class="text-sm text-gray-600 mt-2">856 produk</p>
+</div>
+<div class="bg-white rounded-lg shadow-md p-6 text-center hover-scale cursor-pointer">
+<i class="fas fa-battery-full text-4xl text-blue-600 mb-4"></i>
+<h3 class="font-semibold text-gray-800">Aki Motor</h3>
+<p class="text-sm text-gray-600 mt-2">432 produk</p>
+</div>
+<div class="bg-white rounded-lg shadow-md p-6 text-center hover-scale cursor-pointer">
+<i class="fas fa-lightbulb text-4xl text-blue-600 mb-4"></i>
+<h3 class="font-semibold text-gray-800">Lampu</h3>
+<p class="text-sm text-gray-600 mt-2">678 produk</p>
+</div>
+<div class="bg-white rounded-lg shadow-md p-6 text-center hover-scale cursor-pointer">
+<i class="fas fa-tools text-4xl text-blue-600 mb-4"></i>
+<h3 class="font-semibold text-gray-800">Kampas Rem</h3>
+<p class="text-sm text-gray-600 mt-2">543 produk</p>
+</div>
+<div class="bg-white rounded-lg shadow-md p-6 text-center hover-scale cursor-pointer">
+<i class="fas fa-wrench text-4xl text-blue-600 mb-4"></i>
+<h3 class="font-semibold text-gray-800">Lainnya</h3>
+<p class="text-sm text-gray-600 mt-2">2,345 produk</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Featured Products -->
+<section class="py-16 bg-white">
+<div class="container mx-auto px-4">
+<div class="flex justify-between items-center mb-12">
+<h2 class="text-3xl font-bold text-gray-800">Produk Terlaris</h2>
+<button class="text-blue-600 font-semibold hover:text-blue-700 transition-colors">
+Lihat Semua <i class="fas fa-arrow-right ml-1"></i>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="bg-white rounded-lg shadow-lg overflow-hidden hover-scale cursor-pointer">
+<div class="relative">
+<div class="w-full h-48 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center">
+<i class="fas fa-oil-can text-6xl text-blue-600"></i>
+</div>
+<span class="absolute top-2 left-2 bg-red-500 text-white px-2 py-1 rounded text-sm font-bold">-30%</span>
+<span class="absolute top-2 right-2 bg-green-500 text-white px-2 py-1 rounded text-sm font-bold">BEST SELLER</span>
+</div>
+<div class="p-6">
+<h3 class="font-bold text-lg text-gray-800 mb-2">Oli Yamalube 4T 10W-40</h3>
+<p class="text-gray-600 text-sm mb-4">Oli mesin berkualitas tinggi untuk motor 4 tak</p>
+<div class="flex items-center justify-between">
+<div>
+<span class="text-2xl font-bold text-blue-600">Rp 85.000</span>
+<span class="text-sm text-gray-500 line-through ml-2">Rp 120.000</span>
+</div>
+<button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition-colors">
+<i class="fas fa-cart-plus"></i>
+</button>
+</div>
+<div class="flex items-center mt-3">
+<div class="flex text-yellow-400">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+<span class="text-sm text-gray-600 ml-2">(1,234 ulasan)</span>
+</div>
+</div>
+</div>
+
+<div class="bg-white rounded-lg shadow-lg overflow-hidden hover-scale cursor-pointer">
+<div class="relative">
+<div class="w-full h-48 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center">
+<i class="fas fa-cog text-6xl text-blue-600"></i>
+</div>
+<span class="absolute top-2 left-2 bg-red-500 text-white px-2 py-1 rounded text-sm font-bold">-25%</span>
+</div>
+<div class="p-6">
+<h3 class="font-bold text-lg text-gray-800 mb-2">Filter Udara Honda Vario</h3>
+<p class="text-gray-600 text-sm mb-4">Filter udara original Honda untuk performa optimal</p>
+<div class="flex items-center justify-between">
+<div>
+<span class="text-2xl font-bold text-blue-600">Rp 45.000</span>
+<span class="text-sm text-gray-500 line-through ml-2">Rp 60.000</span>
+</div>
+<button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition-colors">
+<i class="fas fa-cart-plus"></i>
+</button>
+</div>
+<div class="flex items-center mt-3">
+<div class="flex text-yellow-400">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star-half-alt"></i>
+</div>
+<span class="text-sm text-gray-600 ml-2">(856 ulasan)</span>
+</div>
+</div>
+</div>
+
+<div class="bg-white rounded-lg shadow-lg overflow-hidden hover-scale cursor-pointer">
+<div class="relative">
+<div class="w-full h-48 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center">
+<i class="fas fa-battery-full text-6xl text-blue-600"></i>
+</div>
+<span class="absolute top-2 left-2 bg-red-500 text-white px-2 py-1 rounded text-sm font-bold">-20%</span>
+</div>
+<div class="p-6">
+<h3 class="font-bold text-lg text-gray-800 mb-2">Aki GS Astra GTZ5S</h3>
+<p class="text-gray-600 text-sm mb-4">Aki kering maintenance free untuk motor matic</p>
+<div class="flex items-center justify-between">
+<div>
+<span class="text-2xl font-bold text-blue-600">Rp 280.000</span>
+<span class="text-sm text-gray-500 line-through ml-2">Rp 350.000</span>
+</div>
+<button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition-colors">
+<i class="fas fa-cart-plus"></i>
+</button>
+</div>
+<div class="flex items-center mt-3">
+<div class="flex text-yellow-400">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+<span class="text-sm text-gray-600 ml-2">(432 ulasan)</span>
+</div>
+</div>
+</div>
+
+<div class="bg-white rounded-lg shadow-lg overflow-hidden hover-scale cursor-pointer">
+<div class="relative">
+<div class="w-full h-48 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center">
+<i class="fas fa-tools text-6xl text-blue-600"></i>
+</div>
+<span class="absolute top-2 left-2 bg-red-500 text-white px-2 py-1 rounded text-sm font-bold">-35%</span>
+</div>
+<div class="p-6">
+<h3 class="font-bold text-lg text-gray-800 mb-2">Kampas Rem Yamaha NMAX</h3>
+<p class="text-gray-600 text-sm mb-4">Kampas rem depan original Yamaha untuk NMAX</p>
+<div class="flex items-center justify-between">
+<div>
+<span class="text-2xl font-bold text-blue-600">Rp 95.000</span>
+<span class="text-sm text-gray-500 line-through ml-2">Rp 145.000</span>
+</div>
+<button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition-colors">
+<i class="fas fa-cart-plus"></i>
+</button>
+</div>
+<div class="flex items-center mt-3">
+<div class="flex text-yellow-400">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star-half-alt"></i>
+</div>
+<span class="text-sm text-gray-600 ml-2">(678 ulasan)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CTA Section -->
+<section class="gradient-bg text-white py-16">
+<div class="container mx-auto px-4 text-center">
+<h2 class="text-4xl font-bold mb-6">Bergabung dengan 50,000+ Pelanggan Puas</h2>
+<p class="text-xl mb-8 opacity-90">Dapatkan penawaran eksklusif dan update produk terbaru langsung ke email Anda</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center items-center max-w-md mx-auto">
+<input type="email" placeholder="Masukkan email Anda" class="flex-1 px-4 py-3 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-300">
+<button class="bg-white text-blue-600 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition-colors whitespace-nowrap">
+Berlangganan
+</button>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-white py-12">
+<div class="container mx-auto px-4">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div>
+<div class="flex items-center space-x-3 mb-6">
+<div class="w-10 h-10 gradient-bg rounded-lg flex items-center justify-center">
+<i class="fas fa-motorcycle text-white"></i>
+</div>
+<div>
+<h3 class="text-xl font-bold">AspartMotor</h3>
+<p class="text-sm text-gray-400">Spare Part Terpercaya</p>
+</div>
+</div>
+<p class="text-gray-400 mb-4">Marketplace spare part motor terlengkap dan terpercaya di Indonesia dengan garansi resmi dan pengiriman cepat.</p>
+<div class="flex space-x-4">
+<a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-facebook text-xl"></i></a>
+<a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-instagram text-xl"></i></a>
+<a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-whatsapp text-xl"></i></a>
+<a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fab fa-youtube text-xl"></i></a>
+</div>
+</div>
+
+<div>
+<h4 class="font-bold text-lg mb-4">Kategori</h4>
+<ul class="space-y-2 text-gray-400">
+<li><a href="#" class="hover:text-white transition-colors">Oli Mesin</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Filter Udara</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Aki Motor</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Kampas Rem</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Lampu Motor</a></li>
+</ul>
+</div>
+
+<div>
+<h4 class="font-bold text-lg mb-4">Bantuan</h4>
+<ul class="space-y-2 text-gray-400">
+<li><a href="#" class="hover:text-white transition-colors">Cara Berbelanja</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Metode Pembayaran</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Pengiriman</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Garansi & Retur</a></li>
+<li><a href="#" class="hover:text-white transition-colors">FAQ</a></li>
+</ul>
+</div>
+
+<div>
+<h4 class="font-bold text-lg mb-4">Kontak</h4>
+<ul class="space-y-3 text-gray-400">
+<li class="flex items-center space-x-3">
+<i class="fas fa-phone text-blue-400"></i>
+<span>0800-1234-5678</span>
+</li>
+<li class="flex items-center space-x-3">
+<i class="fas fa-envelope text-blue-400"></i>
+<span>info@aspartmotor.com</span>
+</li>
+<li class="flex items-center space-x-3">
+<i class="fas fa-map-marker-alt text-blue-400"></i>
+<span>Jakarta, Indonesia</span>
+</li>
+<li class="flex items-center space-x-3">
+<i class="fas fa-clock text-blue-400"></i>
+<span>24/7 Customer Support</span>
+</li>
+</ul>
+</div>
+</div>
+
+<div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+<p>&copy; 2024 AspartMotor. Semua hak dilindungi. | Syarat & Ketentuan | Kebijakan Privasi</p>
+</div>
+</div>
+</footer>
+
+<script>
+// Notification system
+const notifications = [
+{
+type: 'success',
+icon: 'fas fa-check-circle',
+title: 'Transaksi Berhasil!',
+message: 'Budi dari Jakarta baru saja membeli Oli Yamalube 4T',
+time: 'Baru saja'
+},
+{
+type: 'info',
+icon: 'fas fa-question-circle',
+title: 'Pertanyaan Baru',
+message: 'Sari bertanya: "Apakah ada garansi untuk aki motor?"',
+time: '2 menit lalu'
+},
+{
+type: 'success',
+icon: 'fas fa-shopping-cart',
+title: 'Pesanan Baru!',
+message: 'Andi dari Surabaya memesan Filter Udara Honda',
+time: '5 menit lalu'
+},
+{
+type: 'warning',
+icon: 'fas fa-exclamation-triangle',
+title: 'Stok Terbatas!',
+message: 'Kampas Rem Yamaha NMAX tinggal 3 unit',
+time: '8 menit lalu'
+},
+{
+type: 'info',
+icon: 'fas fa-star',
+title: 'Review Baru',
+message: 'Dedi memberikan rating 5⭐ untuk Aki GS Astra',
+time: '12 menit lalu'
+},
+{
+type: 'success',
+icon: 'fas fa-truck',
+title: 'Pengiriman',
+message: 'Pesanan #12345 sedang dalam perjalanan ke Bandung',
+time: '15 menit lalu'
+}
+];
+
+let notificationIndex = 0;
+
+function createNotification(notification) {
+const notificationEl = document.createElement('div');
+notificationEl.className = `notification bg-white rounded-lg shadow-lg p-4 max-w-sm border-l-4 ${
+notification.type === 'success' ? 'border-green-500' :
+notification.type === 'warning' ? 'border-yellow-500' :
+'border-blue-500'
+}`;
+
+notificationEl.innerHTML = `
+<div class="flex items-start space-x-3">
+<i class="${notification.icon} text-lg ${
+notification.type === 'success' ? 'text-green-500' :
+notification.type === 'warning' ? 'text-yellow-500' :
+'text-blue-500'
+}"></i>
+<div class="flex-1">
+<h4 class="font-semibold text-gray-800 text-sm">${notification.title}</h4>
+<p class="text-gray-600 text-xs mt-1">${notification.message}</p>
+<p class="text-gray-400 text-xs mt-1">${notification.time}</p>
+</div>
+<button onclick="this.parentElement.parentElement.remove()" class="text-gray-400 hover:text-gray-600">
+<i class="fas fa-times"></i>
+</button>
+</div>
+`;
+
+return notificationEl;
+}
+
+function showNotification() {
+const container = document.getElementById('notificationContainer');
+const notification = notifications[notificationIndex];
+const notificationEl = createNotification(notification);
+
+container.appendChild(notificationEl);
+
+// Auto remove after 8 seconds
+setTimeout(() => {
+if (notificationEl.parentElement) {
+notificationEl.classList.add('fade-out');
+setTimeout(() => {
+if (notificationEl.parentElement) {
+notificationEl.remove();
+}
+}, 500);
+}
+}, 8000);
+
+// Keep only last 3 notifications
+const notifications = container.children;
+if (notifications.length > 3) {
+notifications[0].remove();
+}
+
+notificationIndex = (notificationIndex + 1) % notifications.length;
+}
+
+// Show notification every 20 seconds
+setInterval(showNotification, 20000);
+
+// Show first notification after 3 seconds
+setTimeout(showNotification, 3000);
+
+// Add click handlers for interactive elements
+document.addEventListener('DOMContentLoaded', function() {
+// Add to cart buttons
+const addToCartButtons = document.querySelectorAll('button:has(.fa-cart-plus)');
+addToCartButtons.forEach(button => {
+button.addEventListener('click', function() {
+// Simple cart animation
+const originalText = this.innerHTML;
+this.innerHTML = '<i class="fas fa-check"></i>';
+this.classList.add('bg-green-500');
+this.classList.remove('bg-blue-600', 'hover:bg-blue-700');
+
+setTimeout(() => {
+this.innerHTML = originalText;
+this.classList.remove('bg-green-500');
+this.classList.add('bg-blue-600', 'hover:bg-blue-700');
+}, 1500);
+});
+});
+
+// Category hover effects
+const categoryCards = document.querySelectorAll('.hover-scale');
+categoryCards.forEach(card => {
+card.addEventListener('mouseenter', function() {
+this.style.transform = 'scale(1.05)';
+});
+
+card.addEventListener('mouseleave', function() {
+this.style.transform = 'scale(1)';
+});
+});
+});
+</script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'971e29dc002bba25',t:'MTc1NTY1MzgyNi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
